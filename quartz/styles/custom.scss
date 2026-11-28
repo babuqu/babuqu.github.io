@@ -1,0 +1,109 @@
+@use "./variables.scss" as *;
+
+/* ============================================================
+   Dark Academic theme
+   Dark: deep slate blue with cyan accents and serif headings
+   Light: warm paper with ink-blue text
+   ============================================================ */
+
+:root {
+  --light: #f7f5ef;
+  --lightgray: #e6e3d9;
+  --gray: #8a8a82;
+  --darkgray: #3c4650;
+  --dark: #1c2733;
+  --secondary: #2a6f78;
+  --tertiary: #b08d57;
+  --highlight: rgba(42, 111, 120, 0.14);
+  --textHighlight: rgba(176, 141, 87, 0.32);
+}
+
+html[data-theme="dark"] {
+  --light: #141c26;
+  --lightgray: #26313e;
+  --gray: #73869a;
+  --darkgray: #b9c5d0;
+  --dark: #e8eef4;
+  --secondary: #58b8c4;
+  --tertiary: #d4a86a;
+  --highlight: rgba(88, 184, 196, 0.16);
+  --textHighlight: rgba(212, 168, 106, 0.3);
+}
+
+/* Serif headings for an academic feel */
+h1,
+h2,
+h3,
+.article-title,
+.page-title a {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-weight: 600;
+}
+
+h2 {
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.3em;
+}
+
+/* Refined links */
+a {
+  text-decoration-color: var(--lightgray);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: var(--secondary);
+}
+
+/* Sidebar and panels */
+.sidebar {
+  background-color: var(--light);
+}
+
+.nav-file-title,
+.nav-folder-title,
+.explorer .folder-title {
+  font-size: 0.9rem;
+}
+
+/* Code blocks slightly inset */
+pre,
+code {
+  border-radius: 5px;
+}
+
+pre {
+  border-left: 3px solid var(--secondary);
+}
+
+/* Blockquotes with academic accent */
+blockquote {
+  border-left: 3px solid var(--tertiary);
+  padding-left: 1em;
+  color: var(--darkgray);
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+}
+
+th {
+  background-color: var(--lightgray);
+  color: var(--dark);
+}
+
+th,
+td {
+  border: 1px solid var(--lightgray);
+  padding: 0.4em 0.7em;
+}
+
+/* Subtle separator */
+hr {
+  border-color: var(--lightgray);
+}
